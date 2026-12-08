@@ -1,0 +1,6 @@
+{
+  "name": "Handmade with Love",
+  "description": "Custom handmade bracelets crafted with your chosen name—beaded letter bracelets, hand-stamped brass bars, and knotted macramé cords made to order.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
